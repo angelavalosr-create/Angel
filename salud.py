@@ -66,7 +66,54 @@ def convertir(tipo, valor, unidad):
     return valor
 
 
+COLUMNAS_ATAJO = ["Fecha", "Pasos", "Energía activa (kcal)", "Minutos de ejercicio",
+                  "FC en reposo (lpm)", "VFC SDNN (ms)", "Sueño (h)"]
+
+
+def num(s):
+    s = s.strip().replace(" ", "").replace(" ", "")
+    if "," in s:  # iPhone en español: "1.234,5"
+        s = s.replace(".", "").replace(",", ".")
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+
+def leer_atajo(ruta, dias):
+    """Lee salud_diaria.csv, el que va escribiendo el Atajo (ver ATAJO.md)."""
+    filas = {}
+    with open(ruta, encoding="utf-8-sig") as f:
+        for linea in f:
+            partes = linea.strip().split(";")
+            if len(partes) < 2 or not partes[0][:1].isdigit():
+                continue  # cabecera o línea vacía
+            vals = [num(p) for p in partes[1:len(COLUMNAS_ATAJO)]]
+            if len(vals) >= 6 and vals[5] is not None:
+                # La duración del sueño puede llegar en segundos o minutos.
+                vals[5] = vals[5] / 3600 if vals[5] > 1440 else vals[5] / 60 if vals[5] > 24 else vals[5]
+            filas[partes[0]] = vals  # si un día se repite, vale la última
+    dias_ord = sorted(filas)[-dias:]
+    if not dias_ord:
+        sys.exit("El archivo no tiene filas todavía.")
+    print(f"Resumen de {len(dias_ord)} días registrados por el Atajo ({dias_ord[0]} → {dias_ord[-1]})\n")
+    for i, nombre in enumerate(COLUMNAS_ATAJO[1:]):
+        serie = [filas[d][i] for d in dias_ord if i < len(filas[d]) and filas[d][i]]
+        if serie:
+            print(f"  {nombre:24} {statistics.mean(serie):8.1f}  media  (mín {min(serie):.1f}, máx {max(serie):.1f}, {len(serie)} días)")
+    print("\nÚltimos 7 días:")
+    print("  " + " | ".join(c[:12] for c in COLUMNAS_ATAJO))
+    for d in dias_ord[-7:]:
+        print("  " + d + " | " + " | ".join("-" if v is None else f"{v:.0f}" if v >= 100 else f"{v:.1f}" for v in filas[d]))
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1].lower().endswith((".csv", ".txt")):
+        ap = argparse.ArgumentParser()
+        ap.add_argument("archivo")
+        ap.add_argument("--dias", type=int, default=30)
+        a = ap.parse_args()
+        return leer_atajo(a.archivo, a.dias)
     ap = argparse.ArgumentParser()
     ap.add_argument("export")
     ap.add_argument("--dias", type=int, default=30)
