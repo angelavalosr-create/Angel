@@ -11,6 +11,7 @@ Solo usa la biblioteca estándar de Python.
 import argparse
 import csv
 import os
+import re
 import statistics
 import sys
 import zipfile
@@ -72,7 +73,7 @@ COLUMNAS_ATAJO = ["Fecha", "Pasos", "Energía activa (kcal)", "Minutos de ejerci
 
 def num(s):
     s = s.strip().replace(" ", "").replace(" ", "")
-    if "," in s:  # iPhone en español: "1.234,5"
+    if "," in s or re.fullmatch(r"\d{1,3}(\.\d{3})+", s):  # iPhone en español: "1.234,5" / "7.912"
         s = s.replace(".", "").replace(",", ".")
     try:
         return float(s)
