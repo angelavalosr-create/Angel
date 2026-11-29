@@ -1,0 +1,90 @@
+[
+ {
+  "id": "7-magnifics-el-senat-del-montsant-v",
+  "price": 14.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/el-senat-del-montsant/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "abadal-nurva-v",
+  "price": 11.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/abadal-rosat/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "acustic-celler-acustic-negre-v",
+  "price": 13.25,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/acustic/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "alvaro-palacios-finca-dofi-v",
+  "price": 130,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/finca-dofi/",
+  "vintage": "2024",
+  "note": "otras añadas 2022: 110 €, 2021: 105 €"
+ },
+ {
+  "id": "attis-nana-albarino-v",
+  "price": 35.9,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/nana/",
+  "vintage": "2022",
+  "note": "oferta puntual 23.74 €"
+ },
+ {
+  "id": "barco-del-corneta-verdejo-v",
+  "price": 24.7,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/barco-del-corneta/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "belondrade-quinta-apolonia-v",
+  "price": 19.4,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/belondrade-quinta-apolonia/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "can-sumoi-la-rosa-v",
+  "price": 12.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/can-sumoi-la-rosa/",
+  "vintage": "2025",
+  "note": "oferta puntual 9.63 €"
+ },
+ {
+  "id": "canals-canals-siana-terrer-v",
+  "price": 10.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/siana-terrer/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v4-56",
+  "price": 12.75,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/abadal-picapoll/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v6-45",
+  "price": 16.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/can-sumoi-perfum/",
+  "vintage": "2025",
+  "note": ""
+ }
+]
