@@ -568,6 +568,14 @@
   "note": ""
  },
  {
+  "id": "v3-33",
+  "price": 290,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/tinto-pesquera-janus-gran-reserva/",
+  "vintage": "2018",
+  "note": ""
+ },
+ {
   "id": "v3-39",
   "price": 69.25,
   "shop": "Vinissimus",
@@ -1598,5 +1606,469 @@
   "url": "https://www.vilaviniteca.es/es/scala-dei-pla-dels-angels-rosat-2025.html",
   "vintage": "2025",
   "note": "El Corte Inglés 30,25 €"
+ },
+ {
+  "id": "shaya-verdejo",
+  "price": 11.0,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/shaya-2024",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "stratum-la-calera-del-escaramujo-v",
+  "price": 115.0,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/calera-escaramujo-2023",
+  "vintage": "2023",
+  "note": "Decántalo 122,05 €"
+ },
+ {
+  "id": "stratum-los-yesares-monastrell-v",
+  "price": 45.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/cerron-los-yesares-2023",
+  "vintage": "2023",
+  "note": "agotado; Lavinia 43,40 € (2021)"
+ },
+ {
+  "id": "stratum-matas-altas-v",
+  "price": 19.5,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/bodegas-cerron-matas-altas-2024.html",
+  "vintage": "2024",
+  "note": "Bodeboca 19,95 €; Decántalo 19,90 €"
+ },
+ {
+  "id": "terrina-verdes-castros-godello",
+  "price": 8.59,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/supermercado/B001018768601108-verdes-castros-vino-blanco-godello-do-valdeorras-botella-75-cl/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "terroir-sense-fronteres-negre-de-montsant-v",
+  "price": 19.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/terroir-sense-fronteres-negre-2024",
+  "vintage": "2024",
+  "note": "Lavinia 20,40 € (2019)"
+ },
+ {
+  "id": "tomas-postigo-fermentado-en-barrica-blanco-v",
+  "price": 34.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/tomas-postigo-verdejo-fermentado-barrica-2024",
+  "vintage": "2024",
+  "note": "El Corte Inglés 34,90 €"
+ },
+ {
+  "id": "unzu-garnacha-rose-sobre-lias-v",
+  "price": 15.5,
+  "shop": "Decántalo",
+  "url": "https://www.decantalo.com/es/es/unzu-rose-sobre-lias.html",
+  "vintage": "2024",
+  "note": "El Corte Inglés 13,50-16 €"
+ },
+ {
+  "id": "v3-04",
+  "price": 130.0,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/kalamity-2024",
+  "vintage": "2024",
+  "note": "Vila Viniteca 158,90 € (2023)"
+ },
+ {
+  "id": "v3-07",
+  "price": 81.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/contino-vina-olivo-2022",
+  "vintage": "2022",
+  "note": "Vila Viniteca 82,45 € (2021); El Corte Inglés 83 €"
+ },
+ {
+  "id": "v3-08",
+  "price": 37.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/vina-arana-gran-reserva-2017",
+  "vintage": "2017",
+  "note": "Vila Viniteca 44,90 € (2016)"
+ },
+ {
+  "id": "v3-10",
+  "price": 109.5,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/marques-de-vargas-hacienda-pradolagar-2016.html",
+  "vintage": "2016",
+  "note": "Bodeboca 124,90 €; Lavinia 135 €"
+ },
+ {
+  "id": "v3-12",
+  "price": 49.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/bodegas/lan?language_content_entity=es",
+  "vintage": "2021",
+  "note": "Drinks&Co 49,70 € (2017)"
+ },
+ {
+  "id": "v3-18",
+  "price": 539.0,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/bodegas-vega-sicilia",
+  "vintage": null,
+  "note": "Edición Año 2026 (multiañada); Bodeboca 565 €, Lavinia 571 €"
+ },
+ {
+  "id": "v3-31",
+  "price": 123.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/matarromera-esencia-0",
+  "vintage": null,
+  "note": "El Corte Inglés 120 €"
+ },
+ {
+  "id": "v3-32",
+  "price": 144.99,
+  "shop": "Lavinia",
+  "url": "https://www.lavinia.com/es-es/tr3smano-tm-2018-tinto",
+  "vintage": "2018",
+  "note": "agotado; Bodeboca 143,90 € (2019)"
+ },
+ {
+  "id": "v3-35",
+  "price": 57.0,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/club-del-gourmet/A53507567-estuche-vino-tinto-balbas-ancestral-tempranillo-2021-ribera-del-duero/",
+  "vintage": "2021",
+  "note": "botella en estuche; 2020 a 52,90 €"
+ },
+ {
+  "id": "v3-36",
+  "price": 45.5,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/vino-ribera-del-duero/el-canto-de-la-alondra-2021",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "v3-37",
+  "price": 55.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/territorio-luthier-reserva-2019",
+  "vintage": "2019",
+  "note": "Drinks&Co 54 € (2018)"
+ },
+ {
+  "id": "v3-38",
+  "price": 45.55,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/bosque-matasnos-edicion-limitada-2022",
+  "vintage": "2022",
+  "note": "Decántalo 45,50 €; El Corte Inglés 45,55 €"
+ },
+ {
+  "id": "v3-42",
+  "price": 54.95,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/arzuaga-reserva-especial-2020",
+  "vintage": "2020",
+  "note": "Lavinia 67,40 €"
+ },
+ {
+  "id": "v3-44",
+  "price": 285.0,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/emilio-moro-clon-familia-2018",
+  "vintage": "2018",
+  "note": "Vila Viniteca y El Corte Inglés 285 €"
+ },
+ {
+  "id": "v3-45",
+  "price": 59.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/bodegas/finca-rodma",
+  "vintage": "2022",
+  "note": "Decántalo ~58,90 €"
+ },
+ {
+  "id": "v3-48",
+  "price": 47.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/gomez-cruzado-montes-obarenes-2023",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "v3-50",
+  "price": 45.4,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/vina-gravonia-2018",
+  "vintage": "2018",
+  "note": "Lavinia 56,40 € (2017)"
+ },
+ {
+  "id": "v3-51",
+  "price": 35.95,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/flor-muga-blanco-reserva-2022",
+  "vintage": "2022",
+  "note": "El Corte Inglés 33,90-38,75 €; Vila Viniteca 39,60 € (2021)"
+ },
+ {
+  "id": "v3-52",
+  "price": 30.6,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/iraun-2024",
+  "vintage": "2024",
+  "note": "Decántalo 32,25 €; Vila Viniteca 35,75 €"
+ },
+ {
+  "id": "v3-53",
+  "price": 11.95,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/viuda-negra-las-levantadas-2025",
+  "vintage": "2025",
+  "note": "El Corte Inglés 10,20 €"
+ },
+ {
+  "id": "v3-54",
+  "price": 18.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/el-pacto-alto-najerilla-2024",
+  "vintage": "2024",
+  "note": "Decántalo 18,30 € (2023)"
+ },
+ {
+  "id": "v3-55",
+  "price": 15.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/hacienda-lopez-haro-blanco-reserva-2018",
+  "vintage": "2018",
+  "note": ""
+ },
+ {
+  "id": "v3-57",
+  "price": 20.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/amaren-blanco-fermentado-barrica-2022",
+  "vintage": "2022",
+  "note": "Decántalo 20,25 € (2023)"
+ },
+ {
+  "id": "v3-58",
+  "price": 34.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/vina-pomal-vinos-singulares-tempranillo-blanco-reserva-2018",
+  "vintage": "2018",
+  "note": ""
+ },
+ {
+  "id": "v3-60",
+  "price": 7.25,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/el-marido-mi-amiga-semidulce-2025",
+  "vintage": "2025",
+  "note": "semidulce; El Corte Inglés 9,45 €"
+ },
+ {
+  "id": "v3-61",
+  "price": 1890.0,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/castillo-ygay-blanco-gran-reserva-especial-1986-estuche",
+  "vintage": "1986",
+  "note": "agotado; El Corte Inglés ~1.800 €; Lavinia 1.195 €"
+ },
+ {
+  "id": "v3-63",
+  "price": 69.95,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/mirando-2020",
+  "vintage": "2021",
+  "note": "Vila Viniteca 77,65 € (2020)"
+ },
+ {
+  "id": "v3-64",
+  "price": 16.4,
+  "shop": "Lavinia",
+  "url": "https://www.lavinia.com/es-es/dominio-del-bendito-el-primer-paso-2024",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v3-65",
+  "price": 14.95,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/borsao-zarihs-2020",
+  "vintage": "2020",
+  "note": "El Corte Inglés 15,95 €"
+ },
+ {
+  "id": "v3-67",
+  "price": 15.5,
+  "shop": "Decántalo",
+  "url": "https://www.decantalo.com/es/es/ramon-do-casar.html",
+  "vintage": "2025",
+  "note": "Lavinia 15,90 € (2021)"
+ },
+ {
+  "id": "v3-68",
+  "price": 15.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/chan-2025",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v3-71",
+  "price": 14.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/val-galir-godello-2025",
+  "vintage": "2025",
+  "note": "agotado; El Corte Inglés 16,09 €"
+ },
+ {
+  "id": "v4-01",
+  "price": 16.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/huno-reserva-2020",
+  "vintage": "2020",
+  "note": ""
+ },
+ {
+  "id": "v4-02",
+  "price": 13.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/lusco-2025",
+  "vintage": "2025",
+  "note": "Vila Viniteca 13,50 €"
+ },
+ {
+  "id": "v4-03",
+  "price": 16.45,
+  "shop": "Decántalo",
+  "url": "https://www.decantalo.com/es/es/avan-tinto.html",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v4-06",
+  "price": 14.9,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/can-matons-pansa-blanca-2025.html",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v4-07",
+  "price": 13.75,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/alba-abiega-desde-zero-2024",
+  "vintage": "2024",
+  "note": "Decántalo 13,75 €"
+ },
+ {
+  "id": "v4-08",
+  "price": 580.0,
+  "shop": "Lavinia",
+  "url": "https://www.lavinia.com/es-es/rafael-palacios-sorte-o-soro-2023-0-75",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "v4-09",
+  "price": 46.0,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/club-del-gourmet/A37682929-vino-blanco-godeval-revival-godello-2022-valdeorras/",
+  "vintage": "2022",
+  "note": "Decántalo 45 € (2023)"
+ },
+ {
+  "id": "v4-11",
+  "price": 46.4,
+  "shop": "Lavinia",
+  "url": "https://www.lavinia.com/es-es/valdesil-pezas-da-portela-blanco-2022",
+  "vintage": "2022",
+  "note": "mismo precio para 2024"
+ },
+ {
+  "id": "v4-13",
+  "price": 16.0,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/vinos:k:vino-ribeira-sacra:m:bodega-atrium-vitis",
+  "vintage": "2018",
+  "note": "solo encontrado en Drinks&Co"
+ },
+ {
+  "id": "v4-14",
+  "price": 54.9,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/gourmet-club-shop/B001013349200728-avancia-nobleza-vino-blanco-godello-do-valdeorras-botella-75-cl/",
+  "vintage": null,
+  "note": "otra ficha 53 €; Drinks&Co 51,99 € (2021)"
+ },
+ {
+  "id": "v4-16",
+  "price": 22.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/castro-candaz-vertical-2022",
+  "vintage": "2022",
+  "note": "Decántalo 22,95 € (2021); El Corte Inglés 27,50 €"
+ },
+ {
+  "id": "v4-18",
+  "price": 25.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/es/es/vino/la-baraja-godello-2023",
+  "vintage": "2023",
+  "note": "El Corte Inglés 20,69 €"
+ },
+ {
+  "id": "v4-19",
+  "price": 23.25,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/club-del-gourmet/A21878382-vino-blanco-a-coroa-lias-2025-valdeorras/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v4-20",
+  "price": 35.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/virgen-galir-regueiron-2024",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v4-22",
+  "price": 21.0,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/godeval-cepas-vellas-2024",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v4-21",
+  "price": 19.9,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/club-del-gourmet/A43992872-vino-blanco-el-aeronauta-godello-2023-valdeorras/",
+  "vintage": "2023",
+  "note": "precio habitual; en oferta a 15,90 €"
+ },
+ {
+  "id": "v4-25",
+  "price": 25.4,
+  "shop": "Lavinia",
+  "url": "https://www.lavinia.com/es-es/albamar-ceibo-2024",
+  "vintage": "2024",
+  "note": "Bodeboca 25,50 € (agotado)"
+ },
+ {
+  "id": "v4-27",
+  "price": 12.25,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/supermercado/B001018768600522-joaquin-rebolledo-vino-blanco-godello-do-valdeorras-botella-75-cl/",
+  "vintage": null,
+  "note": ""
  }
 ]
