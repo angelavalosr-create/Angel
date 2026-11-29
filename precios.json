@@ -904,6 +904,14 @@
   "note": ""
  },
  {
+  "id": "v6-64",
+  "price": 29.75,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/marques-de-murrieta-reserva/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
   "id": "v7-06",
   "price": 17.65,
   "shop": "Vinissimus",
@@ -2502,5 +2510,181 @@
   "url": "https://www.vilaviniteca.es/es/finca-viladellops-turo-de-les-abelles-2022.html",
   "vintage": "2022",
   "note": "2023 a 28,70 €"
+ },
+ {
+  "id": "v6-48",
+  "price": 12.95,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/anima-mundi-gres-2025",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v6-50",
+  "price": 34.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/cesar-marquez-sufreiral-2023",
+  "vintage": "2023",
+  "note": "agotado"
+ },
+ {
+  "id": "v6-52",
+  "price": 21.9,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/dominio-de-anza-seleccion-de-parcelas-2023.html",
+  "vintage": "2023",
+  "note": "Bodeboca 21,90 €"
+ },
+ {
+  "id": "v6-53",
+  "price": 33.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/poula-2024",
+  "vintage": "2024",
+  "note": "Lavinia 30,40 € (2021)"
+ },
+ {
+  "id": "v6-58",
+  "price": 20.1,
+  "shop": "Decántalo",
+  "url": "https://www.decantalo.com/es/es/quinta-quietud.html",
+  "vintage": "2020",
+  "note": "en Bodeboca se vende como Quinta Quietud Reserva"
+ },
+ {
+  "id": "v6-61",
+  "price": 32.7,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/es/es/vino/finca-sobreno-ildefonso-2016",
+  "vintage": "2016",
+  "note": "disponibilidad dudosa"
+ },
+ {
+  "id": "v6-65",
+  "price": 23.15,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/supermercado/0110118782304192-martinez-lacuesta-hinia-vino-tinto-tempranillo-graciano-mazuelo-reserva-doca-rioja-botella-75-cl/",
+  "vintage": null,
+  "note": "Bodeboca 22,80 € (2016)"
+ },
+ {
+  "id": "v6-66",
+  "price": 26.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/oxer-matalaz-2025",
+  "vintage": "2025",
+  "note": "Vila Viniteca 25,30 €"
+ },
+ {
+  "id": "v7-01",
+  "price": 31.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/avancia-nobleza-mencia-2022",
+  "vintage": "2022",
+  "note": "agotado"
+ },
+ {
+  "id": "v7-09",
+  "price": 23.4,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/guimaro-mundin-2020",
+  "vintage": "2020",
+  "note": "agotado"
+ },
+ {
+  "id": "v7-10",
+  "price": 15.25,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/estranxeiro-blanco-2022",
+  "vintage": "2022",
+  "note": "agotado; Decántalo 14,80 €"
+ },
+ {
+  "id": "v7-12",
+  "price": 37.0,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/minato-rana-2022",
+  "vintage": "2022",
+  "note": "agotado; Lavinia 35,90 € (2021)"
+ },
+ {
+  "id": "v7-13",
+  "price": 20.59,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/vino-ribeira-sacra/silice-blanco-2018",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "v7-14",
+  "price": 12.25,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/matilda-nieves-2024",
+  "vintage": "2024",
+  "note": "agotado"
+ },
+ {
+  "id": "v7-17",
+  "price": 21.65,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/tino-2021",
+  "vintage": "2021",
+  "note": "ya no disponible"
+ },
+ {
+  "id": "v7-19",
+  "price": 27.9,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/luis-anxo",
+  "vintage": "2023",
+  "note": "Bodeboca 27,90 € (agotado)"
+ },
+ {
+  "id": "v7-20",
+  "price": 24.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/torna-pasas-2023",
+  "vintage": "2023",
+  "note": "Lavinia 24,41 € (2018-2019)"
+ },
+ {
+  "id": "v7-21",
+  "price": 15.3,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/bodegas/coto-gomariz",
+  "vintage": "2024",
+  "note": "agotado"
+ },
+ {
+  "id": "v7-22",
+  "price": 16.0,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/eidos-ermos-blanco-2024",
+  "vintage": "2024",
+  "note": "Lavinia 17,90 €"
+ },
+ {
+  "id": "v7-24",
+  "price": 9.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/flower-and-bee-treixadura-2023",
+  "vintage": "2023",
+  "note": "se vende como The Flower and the Bee Treixadura"
+ },
+ {
+  "id": "v7-28",
+  "price": 11.85,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/cava/rimarts-martinez-brut-nature-rose",
+  "vintage": null,
+  "note": "como Rimarts Martínez Brut Nature Rosé; Bodeboca 14,40 € (2023)"
+ },
+ {
+  "id": "v7-36",
+  "price": 32.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/brega-2021",
+  "vintage": "2021",
+  "note": "El Corte Inglés 32,75 €"
  }
 ]
