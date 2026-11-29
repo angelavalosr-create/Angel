@@ -1166,5 +1166,157 @@
   "url": "https://www.vinissimus.com/es/vino/furvus/",
   "vintage": "2024",
   "note": ""
+ },
+ {
+  "id": "campo-viejo-reserva",
+  "price": 11.89,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/supermercado/0110118782300604-campo-viejo-vino-tinto-reserva-doca-rioja-botella-75-cl/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "casar-de-burbia-hombros-v",
+  "price": 19.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/hombros-2021",
+  "vintage": "2021",
+  "note": "Decántalo 19,35 € (2020)"
+ },
+ {
+  "id": "arzuaga-rosae-v",
+  "price": 11.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/arzuaga-rosae-2024",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "bodega-de-bardos-rueda-verdejo-v",
+  "price": 7.7,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/bardos-verdejo-2025",
+  "vintage": "2025",
+  "note": "Decántalo ~7,55 €"
+ },
+ {
+  "id": "bodegas-abadia-de-san-quirce-verdejo",
+  "price": 10.75,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/abadia-san-quirce-verdejo-2024",
+  "vintage": "2024",
+  "note": "El Corte Inglés lo lista entre 14,25 y 15,19 €"
+ },
+ {
+  "id": "bodegas-gerardo-mendez-rias-baixas-albarino",
+  "price": 18.1,
+  "shop": "Bodeboca",
+  "url": "https://bodeboca.com/vino/gerardo-mendez-albarino-ferreiro-2025",
+  "vintage": "2025",
+  "note": "Albariño Do Ferreiro; Vila Viniteca 17,90 € (2023)"
+ },
+ {
+  "id": "bodegas-javier-san-pedro-ortega-cueva-de-lobos-crianza",
+  "price": 6.6,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/vino-rioja/cueva-de-lobos-crianza-2020",
+  "vintage": "2020",
+  "note": "solo encontrado en Drinks&Co"
+ },
+ {
+  "id": "can-rafols-dels-caus-gran-caus-rosat-v",
+  "price": 19.4,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/gran-caus-rosado-2024",
+  "vintage": "2024",
+  "note": "Vila Viniteca 20,95 € (2024)"
+ },
+ {
+  "id": "cantalapiedra-majuelo-del-chiviritero-v",
+  "price": 24.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/majuelo-chiviritero-2024",
+  "vintage": "2024",
+  "note": "Decántalo 22,40 €"
+ },
+ {
+  "id": "cara-nord-mineral-del-montsant-v",
+  "price": 12.55,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/mineral-del-montsant-2023.html",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "carchelo-muri-veteres-monastrell-v",
+  "price": 39.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/muri-veteres-monastrell-2020",
+  "vintage": "2020",
+  "note": ""
+ },
+ {
+  "id": "casal-garcia",
+  "price": 6.29,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/supermercado/marcas/casal-garcia/supermercado/bebidas/vinos/",
+  "vintage": null,
+  "note": "precio de lista; con promo 3 uds baja"
+ },
+ {
+  "id": "celler-masroig-les-sorts-sycar-v",
+  "price": 13.6,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/les-sorts-sycar-2023",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "celler-masroig-les-sorts-vinyes-velles-v",
+  "price": 17.95,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/celler-masroig",
+  "vintage": "2023",
+  "note": "Bodeboca 17,90-19,75 €"
+ },
+ {
+  "id": "cesar-marquez-valtuille-v",
+  "price": 19.9,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/bodegas/cesar-marquez",
+  "vintage": "2021",
+  "note": "Bodeboca 2024 en venta privada a 17,25 € (PVPR 20 €)"
+ },
+ {
+  "id": "champagne-lallier-grande-reserve-brut",
+  "price": 34.87,
+  "shop": "Uvinum",
+  "url": "https://www.uvinum.es/champagne/lallier-grand-cru-grande-reserve-brut",
+  "vintage": null,
+  "note": "Drinks&Co ~30,90 € (sin stock)"
+ },
+ {
+  "id": "clos-figueres-v",
+  "price": 67.95,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/clos-figueras-2022",
+  "vintage": "2022",
+  "note": "Lavinia 69,41 € (2021)"
+ },
+ {
+  "id": "dominio-de-tares-bembibre-mencia-v",
+  "price": 31.9,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/club-del-gourmet/A18851894-vino-tinto-bembibre-dominio-de-tares-mencia-2020-bierzo/",
+  "vintage": "2020",
+  "note": "Bodeboca 28,50 € (2018)"
+ },
+ {
+  "id": "dominio-do-bibei-lacima-v",
+  "price": 43.75,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/dominio-do-bibei-lacima-2020.html",
+  "vintage": "2020",
+  "note": "Lavinia 44,39 €"
  }
 ]
