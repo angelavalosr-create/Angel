@@ -64,6 +64,14 @@
   "note": ""
  },
  {
+  "id": "can-rafols-dels-caus-gran-caus-rosat-v",
+  "price": 17.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/gran-caus-rosado/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
   "id": "can-sumoi-la-rosa-v",
   "price": 12.95,
   "shop": "Vinissimus",
@@ -333,6 +341,14 @@
   "shop": "Vinissimus",
   "url": "https://www.vinissimus.com/es/vino/pittacum-aurea/",
   "vintage": "2020",
+  "note": ""
+ },
+ {
+  "id": "raul-perez-atalier-v",
+  "price": 18.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/atalier-albarino/",
+  "vintage": "2025",
   "note": ""
  },
  {
@@ -824,6 +840,14 @@
   "note": ""
  },
  {
+  "id": "v6-24",
+  "price": 44.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/albarino-de-fefinanes-iii-ano/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
   "id": "v6-26",
   "price": 39.25,
   "shop": "Vinissimus",
@@ -952,6 +976,14 @@
   "note": ""
  },
  {
+  "id": "v7-58",
+  "price": 14.9,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/via-edetana-negre/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
   "id": "v7-61",
   "price": 14.9,
   "shop": "Vinissimus",
@@ -1032,11 +1064,27 @@
   "note": ""
  },
  {
+  "id": "v8-28",
+  "price": 12.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/pura-vida-tinto/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
   "id": "v8-29",
   "price": 14.9,
   "shop": "Vinissimus",
   "url": "https://www.vinissimus.com/es/vino/sios-cau-del-gat/",
   "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v8-31",
+  "price": 8.2,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/petit-sios-negre/",
+  "vintage": "2025",
   "note": ""
  },
  {
@@ -1224,14 +1272,6 @@
   "note": "solo encontrado en Drinks&Co"
  },
  {
-  "id": "can-rafols-dels-caus-gran-caus-rosat-v",
-  "price": 19.4,
-  "shop": "Bodeboca",
-  "url": "https://www.bodeboca.com/vino/gran-caus-rosado-2024",
-  "vintage": "2024",
-  "note": "Vila Viniteca 20,95 € (2024)"
- },
- {
   "id": "cantalapiedra-majuelo-del-chiviritero-v",
   "price": 24.9,
   "shop": "Bodeboca",
@@ -1318,5 +1358,245 @@
   "url": "https://www.vilaviniteca.es/es/dominio-do-bibei-lacima-2020.html",
   "vintage": "2020",
   "note": "Lavinia 44,39 €"
+ },
+ {
+  "id": "dosterras-montsant-v",
+  "price": 22.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/dosterras-2018",
+  "vintage": "2018",
+  "note": ""
+ },
+ {
+  "id": "dosterras-vermell-v",
+  "price": 15.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/dosterras-vermell-2021",
+  "vintage": "2021",
+  "note": "agotado en el momento de la consulta"
+ },
+ {
+  "id": "envinate-lousas-vina-de-aldea-v",
+  "price": 24.41,
+  "shop": "Lavinia",
+  "url": "https://www.lavinia.com/es-es/envinate-lousas-vinas-de-aldea-2023",
+  "vintage": "2023",
+  "note": "agotado; 2022 a 23,90 €"
+ },
+ {
+  "id": "familia-gil-clar-del-bosc-v",
+  "price": 38.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/clar-bosc-2020",
+  "vintage": "2020",
+  "note": "agotado en el momento de la consulta"
+ },
+ {
+  "id": "finca-los-aljibes-enclave-monastrell-v",
+  "price": 22.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/pt/es/vino/enclave-los-aljibes-2016",
+  "vintage": "2016",
+  "note": "Drinks&Co 22,50 €"
+ },
+ {
+  "id": "fulcro-finca-a-pedreira-albarino-v",
+  "price": 13.95,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/fulcro-pedreira-2025",
+  "vintage": "2025",
+  "note": "Decántalo 15,55 € (2024)"
+ },
+ {
+  "id": "fulcro-o-equilibrio-v",
+  "price": 26.75,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/fulcro-equilibrio-2024",
+  "vintage": "2024",
+  "note": "Decántalo ~24,60-25,85 €"
+ },
+ {
+  "id": "gerardo-mendez-do-ferreiro-cepas-vellas-v",
+  "price": 41.5,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/do-ferreiro-cepas-vellas-2023.html",
+  "vintage": "2023",
+  "note": "Bodeboca 36,50 € (2024, agotado); Lavinia 46,90 € (2024)"
+ },
+ {
+  "id": "godeval",
+  "price": 14.9,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/supermercado/B001018768600647-vina-godeval-vino-blanco-godello-do-valdeorras-botella-75-cl/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "hacienda-lopez-de-haro-classica-gran-reserva-rosado-v",
+  "price": 54.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/classica-gran-reserva-rosado-2013",
+  "vintage": "2013",
+  "note": ""
+ },
+ {
+  "id": "hombre-pez-sdd6",
+  "price": 4.99,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/vino-rueda/hombre-pez-verdejo-2021",
+  "vintage": "2021",
+  "note": "solo encontrado en Drinks&Co"
+ },
+ {
+  "id": "jeromin-puerta-de-alcala-rosado",
+  "price": 3.32,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/supermercado/B001018761502170-puerta-de-alcala-vino-rosado-do-vinos-de-madrid-botella-75-cl/",
+  "vintage": null,
+  "note": "otra ficha 3,54 €"
+ },
+ {
+  "id": "jose-pariente-a-vilerma",
+  "price": 16.0,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/supermercado/B001018768601637-a-vilerma-vino-blanco-do-ribeiro-botella-75-cl/",
+  "vintage": null,
+  "note": "Bodeboca 15,25 € (12,50 € en venta privada)"
+ },
+ {
+  "id": "jose-pariente-finca-las-comas-verdejo-v",
+  "price": 49.95,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/jose-pariente-finca-las-comas-2023",
+  "vintage": "2023",
+  "note": "Decántalo 50,88 €"
+ },
+ {
+  "id": "josep-grau-l-efecte-volador-v",
+  "price": 9.55,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/vino-montsant/lefecte-volador-2021",
+  "vintage": "2021",
+  "note": "Decántalo ~10,15 € (2023)"
+ },
+ {
+  "id": "josep-grau-la-florens-v",
+  "price": 27.1,
+  "shop": "Decántalo",
+  "url": "https://www.decantalo.com/es/es/josep-grau-la-florens.html",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "josep-grau-vespres-v",
+  "price": 15.55,
+  "shop": "Decántalo",
+  "url": "https://www.decantalo.com/us/en/wine/q/winery_josep-grau-viticultor/",
+  "vintage": "2024",
+  "note": "precio en euros de su tienda europea; Lavinia 14,90 € (2018)"
+ },
+ {
+  "id": "la-vizcaina-la-poulosa-v",
+  "price": 21.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/la-vizcaina-la-poulosa-2020",
+  "vintage": "2023",
+  "note": "Drinks&Co 24,90 € (2020)"
+ },
+ {
+  "id": "las-pedreras-arquiton-rosado-v",
+  "price": 22.91,
+  "shop": "Lavinia",
+  "url": "https://www.lavinia.com/es-es/las-pedreras-arquiton-rosado-2024-0-75",
+  "vintage": "2025",
+  "note": "Bodeboca 22,90 € (2022)"
+ },
+ {
+  "id": "llopart-vibrant-rose-v",
+  "price": 19.35,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/llopart-vi-brant-2024.html",
+  "vintage": "2024",
+  "note": "Drinks&Co 17,80 € (2020-21)"
+ },
+ {
+  "id": "mantel-blanco-verdejo",
+  "price": 8.95,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/supermercado/B001018766300216-mantel-blanco-vino-blanco-verdejo-do-rueda-botella-75-cl/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "martin-codax-arousa-v",
+  "price": 24.9,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/supermercado/0110118769602485-martin-codax-arousa-vino-blanco-albarino-do-rias-baixas-botella-75-cl/",
+  "vintage": null,
+  "note": "agotado temporalmente; Drinks&Co 18,90 € (2020)"
+ },
+ {
+  "id": "mas-d-en-gil-clos-fonta-v",
+  "price": 67.95,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/mas-d-en-gil-clos-fonta-2019.html",
+  "vintage": "2019",
+  "note": ""
+ },
+ {
+  "id": "mateus-nicolau-de-almeida-mater-dome-tinto",
+  "price": 34.75,
+  "shop": "Decántalo",
+  "url": "https://www.decantalo.com/es/es/mater-dome-tinto.html",
+  "vintage": "2009",
+  "note": "Bodeboca 35,95 € (agotado)"
+ },
+ {
+  "id": "merum-priorati-desti-v",
+  "price": 39.95,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/vino-priorat/merum-priorati-desti-2018",
+  "vintage": "2020",
+  "note": ""
+ },
+ {
+  "id": "merum-priorati-el-cel-v",
+  "price": 62.9,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/bodegas/merum-priorati",
+  "vintage": "2019",
+  "note": "2017-2018 a ~62 €"
+ },
+ {
+  "id": "naveran-perles-roses-brut-rose-v",
+  "price": 19.9,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/naveran-perles-roses-brut-nature-2022.html",
+  "vintage": "2022",
+  "note": "Drinks&Co 16,90 € (2020)"
+ },
+ {
+  "id": "paxaro-tolo-tinto-v",
+  "price": 23.9,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/paxaro-tolo-2023.html",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "pazo-de-rubianes-1411-albarino-v",
+  "price": 34.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/pazo-rubianes-1411-2023",
+  "vintage": "2023",
+  "note": "agotado en el momento de la consulta"
+ },
+ {
+  "id": "scala-dei-pla-dels-angels-rosado-v",
+  "price": 32.9,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/scala-dei-pla-dels-angels-rosat-2025.html",
+  "vintage": "2025",
+  "note": "El Corte Inglés 30,25 €"
  }
 ]
