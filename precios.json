@@ -1112,6 +1112,38 @@
   "note": "oferta puntual 10.82 €"
  },
  {
+  "id": "v8-42",
+  "price": 12.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/j-antonio-ponce-la-casilla/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v8-43",
+  "price": 23.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/j-antonio-ponce-pino/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v8-51",
+  "price": 21.4,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/don-px-toro-de-albala-joven/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "v9-01",
+  "price": 277.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/recaredo-homenaje-a-josep-mata-capellades/",
+  "vintage": "2004",
+  "note": ""
+ },
+ {
   "id": "v9-15",
   "price": 25.25,
   "shop": "Vinissimus",
@@ -1160,6 +1192,14 @@
   "note": ""
  },
  {
+  "id": "v9-38",
+  "price": 66.4,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/louis-roederer-brut-collection-244/",
+  "vintage": null,
+  "note": ""
+ },
+ {
   "id": "v9-39",
   "price": 115.8,
   "shop": "Vinissimus",
@@ -1168,10 +1208,26 @@
   "note": ""
  },
  {
+  "id": "v9-40",
+  "price": 69.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/andre-clouet-un-jour-de-grand-cru/",
+  "vintage": null,
+  "note": ""
+ },
+ {
   "id": "v9-43",
   "price": 62.8,
   "shop": "Vinissimus",
   "url": "https://www.vinissimus.com/es/vino/veuve-clicquot-brut-rose/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v9-44",
+  "price": 59.8,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/billecart-salmon-champagne-brut-reserve/",
   "vintage": null,
   "note": ""
  },
@@ -1198,6 +1254,14 @@
   "url": "https://www.vinissimus.com/es/vino/gosset-grande-reserve/",
   "vintage": null,
   "note": ""
+ },
+ {
+  "id": "verderrubi-pita-verdejo",
+  "price": 8.55,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/pita-verderrubi-verdejo-ecologico/",
+  "vintage": "2025",
+  "note": "oferta puntual 6.36 €"
  },
  {
   "id": "vetus-flor-de-vetus-verdejo-v",
