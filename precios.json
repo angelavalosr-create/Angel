@@ -1160,6 +1160,14 @@
   "note": "oferta puntual 16.33 €"
  },
  {
+  "id": "v9-30",
+  "price": 236,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/dom-perignon/",
+  "vintage": "2018",
+  "note": ""
+ },
+ {
   "id": "v9-32",
   "price": 263.6,
   "shop": "Vinissimus",
@@ -2750,5 +2758,317 @@
   "url": "https://www.bodeboca.com/vino/brega-2021",
   "vintage": "2021",
   "note": "El Corte Inglés 32,75 €"
+ },
+ {
+  "id": "v7-40",
+  "price": 11.75,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/garnacha-fuego-2021",
+  "vintage": "2021",
+  "note": "Drinks&Co 10,35 € (2018)"
+ },
+ {
+  "id": "v7-44",
+  "price": 11.0,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/bodegas/agricola-portera",
+  "vintage": "2024",
+  "note": "2021 a 9,90 €"
+ },
+ {
+  "id": "v7-50",
+  "price": 5.95,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/l/vino/ct-tinto?maker=Familia+Bastida",
+  "vintage": "2020",
+  "note": "solo encontrado en Drinks&Co"
+ },
+ {
+  "id": "v7-55",
+  "price": 37.25,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/bodegas/edetaria",
+  "vintage": "2018",
+  "note": "solo encontrado en Drinks&Co"
+ },
+ {
+  "id": "v7-59",
+  "price": 17.95,
+  "shop": "Bodeboca",
+  "url": "https://bodeboca.com/vino/herencia-altes-la-pilosa-2017",
+  "vintage": "2024",
+  "note": "Decántalo 17,50 €"
+ },
+ {
+  "id": "v7-63",
+  "price": 8.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/aire-protos-2025",
+  "vintage": "2025",
+  "note": "El Corte Inglés 9,99 €"
+ },
+ {
+  "id": "v8-05",
+  "price": 36.95,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/vinos/elaborador/belondrade.html",
+  "vintage": "2019",
+  "note": ""
+ },
+ {
+  "id": "v8-08",
+  "price": 19.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/es/es/vino/infinito-2019",
+  "vintage": "2019",
+  "note": "Drinks&Co 18,90 € (2018)"
+ },
+ {
+  "id": "v8-11",
+  "price": 6.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/honoro-vera-monastrell-2024",
+  "vintage": "2024",
+  "note": "Decántalo 6,95 €"
+ },
+ {
+  "id": "v8-12",
+  "price": 16.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/goru-38-barrels-2021",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "v8-13",
+  "price": 11.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/goru-gold-tinto-2018",
+  "vintage": "2018",
+  "note": "Decántalo 11,90 € (2020)"
+ },
+ {
+  "id": "v8-15",
+  "price": 8.75,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/barahonda-barrica-2024",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v8-19",
+  "price": 24.35,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/giro-abargues-2024",
+  "vintage": "2024",
+  "note": "agotado; Decántalo 24,95 €"
+ },
+ {
+  "id": "v8-23",
+  "price": 5.9,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/vino-alicante/tarima-mediterraneo-2022",
+  "vintage": "2022",
+  "note": "Decántalo 6,50 € (2021)"
+ },
+ {
+  "id": "v8-27",
+  "price": 32.65,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/torres-purgatori-2022.html",
+  "vintage": "2022",
+  "note": "Bodeboca 34,90 €"
+ },
+ {
+  "id": "v8-33",
+  "price": 24.95,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/escoda-sanahuja-les-paradetes-2022.html",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v8-44",
+  "price": 7.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/parajes-valle-macabeo-ecologico-2023",
+  "vintage": "2023",
+  "note": "agotado"
+ },
+ {
+  "id": "v8-45",
+  "price": 17.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/dv-chardonnay-2021",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "v8-46",
+  "price": 19.5,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/vino-lanzarote/bermejo-diego-seco-2021",
+  "vintage": "2021",
+  "note": "otra ficha 16,50 €"
+ },
+ {
+  "id": "v8-49",
+  "price": 36.95,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/club-del-gourmet/A38243994-vino-espumoso-rosado-bermejo-listan-brut-nature-lanzarote/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v9-03",
+  "price": 55.6,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/supermercado/B001018729105991-llopart-ex-vite-vino-espumoso-brut-corpinnat-botella-75-cl/",
+  "vintage": null,
+  "note": "otra ficha 59,90 €"
+ },
+ {
+  "id": "v9-05",
+  "price": 65.8,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/llopart-original-1887-brut-nature-2013.html",
+  "vintage": "2013",
+  "note": ""
+ },
+ {
+  "id": "v9-06",
+  "price": 41.9,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/mestres?manufacturer=33708%2C32589",
+  "vintage": "2018",
+  "note": "Lavinia 45,40 €"
+ },
+ {
+  "id": "v9-08",
+  "price": 39.5,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/club-del-gourmet/A44859906-cava-opus-paraje-calificado-vallcirera-brut-nature-2020-art-laieta-alta-alella/",
+  "vintage": "2020",
+  "note": "Bodeboca 36,50 € (2021, con estuche)"
+ },
+ {
+  "id": "v9-10",
+  "price": 42.5,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/club-del-gourmet/A12890064-cava-gran-juve-and-camps-brut-gran-reserva/",
+  "vintage": null,
+  "note": "se vende como Gran Juvé & Camps Brut Gran Reserva; Bodeboca 39,95 € (2018, con estuche)"
+ },
+ {
+  "id": "v9-11",
+  "price": 37.6,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/bodegas/juve-camps?language_content_entity=it",
+  "vintage": "2018",
+  "note": ""
+ },
+ {
+  "id": "v9-26",
+  "price": 256.95,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/krug-grande-cuvee-brut-173eme-edition.html",
+  "vintage": null,
+  "note": "173ème Édition; Drinks&Co 261,69 €"
+ },
+ {
+  "id": "v9-27",
+  "price": 300.0,
+  "shop": "Lavinia",
+  "url": "https://www.lavinia.com/es-es/jacques-selosse-blanc-de-blancs-grand-cru-initial",
+  "vintage": null,
+  "note": "agotado; precios muy dispares entre tiendas"
+ },
+ {
+  "id": "v9-28",
+  "price": 575.0,
+  "shop": "Lavinia",
+  "url": "https://www.lavinia.com/es-es/jacques-selosse-grand-cru-blanc-de-blancs-substance",
+  "vintage": null,
+  "note": "precios muy dispares entre tiendas"
+ },
+ {
+  "id": "v9-36",
+  "price": 89.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/ruinart-rose",
+  "vintage": null,
+  "note": "Vila Viniteca 91,95 €; Drinks&Co 78,50 €"
+ },
+ {
+  "id": "v9-37",
+  "price": 102.3,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/vouette-sorbee-fidele",
+  "vintage": null,
+  "note": "precios dispares: Decántalo 81,43 €, Lavinia 75,90 € (ficha antigua)"
+ },
+ {
+  "id": "v9-41",
+  "price": 73.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/clandestin-les-semblables-boreal-2023",
+  "vintage": "2023",
+  "note": "Decántalo 71,80 €; Vila Viniteca 67,90 €"
+ },
+ {
+  "id": "v9-42",
+  "price": 78.0,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/laurent-perrier-heritage-brut",
+  "vintage": null,
+  "note": "El Corte Inglés 80 € (estuche)"
+ },
+ {
+  "id": "v9-46",
+  "price": 56.5,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/perrier-jouet-grand-brut.html",
+  "vintage": null,
+  "note": "Bodeboca 53,90–61,10 €; El Corte Inglés 55,65–62,65 €"
+ },
+ {
+  "id": "v9-48",
+  "price": 68.95,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/champagne-bereche-fils-brut-reserve",
+  "vintage": null,
+  "note": "Drinks&Co 52,66–61,99 €"
+ },
+ {
+  "id": "valminor-davila-o-rosal",
+  "price": 16.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/davila-rosal-2023",
+  "vintage": "2023",
+  "note": "añada 2024 también a 16,90 €"
+ },
+ {
+  "id": "vina-caeira-albarino-v",
+  "price": 17.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/vina-caeira-2022",
+  "vintage": "2022",
+  "note": "agotado"
+ },
+ {
+  "id": "vina-costeira",
+  "price": 8.27,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/supermercado/B001018768600480-vina-costeira-vino-blanco-do-ribeiro-botella-75-cl/",
+  "vintage": null,
+  "note": "Drinks&Co 6,75–6,95 €"
+ },
+ {
+  "id": "vinyes-domenech-teixar-v",
+  "price": 59.95,
+  "shop": "Vila Viniteca",
+  "url": "https://www.vilaviniteca.es/es/vinyes-domenech",
+  "vintage": "2020",
+  "note": "URL de la ficha de bodega; 2019 a 58,50 €"
  }
 ]
