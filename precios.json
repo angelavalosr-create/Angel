@@ -24,6 +24,14 @@
   "note": ""
  },
  {
+  "id": "acustic-celler-brao-vinyes-velles-v",
+  "price": 22.3,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/brao/",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
   "id": "alvaro-palacios-finca-dofi-v",
   "price": 130,
   "shop": "Vinissimus",
@@ -72,6 +80,630 @@
   "note": ""
  },
  {
+  "id": "castano-casa-cisca-monastrell-v",
+  "price": 46.75,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/castano-casa-cisca/",
+  "vintage": "2020",
+  "note": ""
+ },
+ {
+  "id": "castro-candaz-finca-el-curvado-v",
+  "price": 19.4,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/castro-candaz-finca-el-curvado/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "castro-candaz-mencia-v",
+  "price": 14.1,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/castro-candaz/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "celler-de-capcanes-flor-de-primavera-peraj-ha-abib-v",
+  "price": 29.75,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/flor-de-primavera-peraj-ha-abib/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "christian-barbier-deunido-v",
+  "price": 22.05,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/christian-barbier-deunido/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "clos-mogador-com-tu-la-figuera-v",
+  "price": 33.9,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/com-tu/",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "coca-i-fito-jaspi-negre-v",
+  "price": 11.3,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/jaspi-negre/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "coca-i-fito-maragda-v",
+  "price": 19.9,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/coca-i-fito-maragda/",
+  "vintage": "2019",
+  "note": ""
+ },
+ {
+  "id": "compania-de-vinos-trico-albarino-v",
+  "price": 26.6,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/trico/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "dominio-del-aguila-picaro-del-aguila-clarete-v",
+  "price": 50.2,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/picaro-del-aguila-clarete/",
+  "vintage": "2024",
+  "note": "oferta puntual 37.34 €"
+ },
+ {
+  "id": "espectacle-del-montsant-v",
+  "price": 151.65,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/espectacle/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "ferrer-bobet-seleccio-especial-vinyes-velles-v",
+  "price": 78.75,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/ferrer-bobet-seleccio-especial/",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "ferrer-bobet-vinyes-velles-v",
+  "price": 42.75,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/ferrer-bobet-vinyes-velles/",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "follas-novas-sczl",
+  "price": 10.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/follas-novas/",
+  "vintage": "2023",
+  "note": "oferta puntual 7.69 €"
+ },
+ {
+  "id": "forjas-del-salnes-leirana-albarino-v",
+  "price": 15.4,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/leirana-albarino/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "gonzalo-celayeta-la-huella-de-aitana-rosado-v",
+  "price": 10.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/la-huella-de-aitana/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "gramona-mart-xarello-vermell-v",
+  "price": 17.7,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/gramona-mart/",
+  "vintage": "2025",
+  "note": "oferta puntual 13.17 €"
+ },
+ {
+  "id": "guimaro-finca-meixeman-ribeira-sacra-mencia-v",
+  "price": 25.75,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/guimaro-finca-meixeman/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "joan-d-anguera-altaroses-v",
+  "price": 18.1,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/altaroses/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "joan-d-anguera-planella-v",
+  "price": 19.55,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/planella/",
+  "vintage": "2023",
+  "note": "oferta puntual 15.35 €"
+ },
+ {
+  "id": "la-vizcaina-el-rapolao-v",
+  "price": 21.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/rapolao/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "la-vizcaina-las-gundinas-v",
+  "price": 20.65,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/las-gundinas/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "luzon-altos-de-luzon-v",
+  "price": 13.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/altos-de-luzon/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "marques-de-riscal-limousin-v",
+  "price": 21.05,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/marques-de-riscal-limousin/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "martinet-cami-pesseroles-v",
+  "price": 99,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/cami-pesseroles/",
+  "vintage": "2024",
+  "note": "oferta puntual 77.73 €; otras añadas 2014: 113.1 €, 2012: 136 €, 2011: 148.1 €"
+ },
+ {
+  "id": "martinet-els-escurcons-v",
+  "price": 129.2,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/els-escurcons/",
+  "vintage": "2017",
+  "note": "oferta puntual 96.1 €; otras añadas 2015: 176.6 €, 2014: 148.9 €, 2011: 154.2 €"
+ },
+ {
+  "id": "mas-asturias-massuria-v",
+  "price": 32.25,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/massuria/",
+  "vintage": "2021",
+  "note": "oferta puntual 25.32 €"
+ },
+ {
+  "id": "mas-doix-doix-v",
+  "price": 112.15,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/doix/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "matarromera-melior-verdejo-v",
+  "price": 7.45,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/melior-de-matarromera-blanco/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "pago-del-cielo-celeste-verdejo-v",
+  "price": 9.7,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/celese-verdejo/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "pares-balta-syrah-radix-rose-v",
+  "price": 23.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/radix-syrah-rose/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "pittacum-aurea-v",
+  "price": 38.9,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/pittacum-aurea/",
+  "vintage": "2020",
+  "note": ""
+ },
+ {
+  "id": "raul-perez-ultreia-saint-jacques-mencia-v",
+  "price": 11.25,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/ultreia-saint-jacques/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "raul-perez-ultreia-valtuille-mencia-v",
+  "price": 55.45,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/ultreia-de-valtuille/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "sangenis-i-vaque-clos-monlleo-v",
+  "price": 54.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/clos-monlleo/",
+  "vintage": "2012",
+  "note": ""
+ },
+ {
+  "id": "sileo-costers-de-cornudella-v",
+  "price": 21.3,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/costers-de-cornudella/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "sindicat-la-figuera-vi-sec-garnatxa-negra-v",
+  "price": 13.25,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/sindicat-la-figuera/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "terroir-al-limit-les-manyes-v",
+  "price": 262.45,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/les-manyes/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "v3-01",
+  "price": 285.55,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/castillo-ygay-gran-reserva-especial/",
+  "vintage": "2012",
+  "note": "otras añadas 2010: 970.4 €, 1968: 793.05 €, 1934: 1212.15 €"
+ },
+ {
+  "id": "v3-02",
+  "price": 173.05,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/la-nieta/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "v3-03",
+  "price": 57.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/200-monges-reserva/",
+  "vintage": "2015",
+  "note": ""
+ },
+ {
+  "id": "v3-05",
+  "price": 243.75,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/la-rioja-alta-gran-reserva-890/",
+  "vintage": "2011",
+  "note": ""
+ },
+ {
+  "id": "v3-06",
+  "price": 83.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/torre-muga/",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "v3-09",
+  "price": 41.85,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/macan-clasico/",
+  "vintage": "2022",
+  "note": "otras añadas 2020: 56.95 €"
+ },
+ {
+  "id": "v3-11",
+  "price": 63.85,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/marques-de-caceres-gaudium/",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "v3-13",
+  "price": 110.3,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/baron-de-chirel/",
+  "vintage": "2020",
+  "note": ""
+ },
+ {
+  "id": "v3-14",
+  "price": 29.9,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/vina-bosconia-reserva/",
+  "vintage": "2015",
+  "note": ""
+ },
+ {
+  "id": "v3-15",
+  "price": 398.01,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/contador/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v3-16",
+  "price": 224.7,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/cirsion/",
+  "vintage": "2020",
+  "note": ""
+ },
+ {
+  "id": "v3-17",
+  "price": 152.25,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/amancio/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v3-19",
+  "price": 1800.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/pingus/",
+  "vintage": "2023",
+  "note": "otras añadas 2019: 1530.75 €, 2018: 2469.05 €"
+ },
+ {
+  "id": "v3-20",
+  "price": 524.85,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/vega-sicilia-unico/",
+  "vintage": "2016",
+  "note": ""
+ },
+ {
+  "id": "v3-21",
+  "price": 179.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/alabaster/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v3-22",
+  "price": 169,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/pago-de-carraovejas-cuesta-de-las-liebres/",
+  "vintage": "2020",
+  "note": ""
+ },
+ {
+  "id": "v3-23",
+  "price": 279.9,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/dominio-del-aguila-penas-aladas-gr/",
+  "vintage": "2020",
+  "note": "otras añadas 2016: 720.6 €, 2015: 409.6 €, 2014: 453.25 €"
+ },
+ {
+  "id": "v3-25",
+  "price": 92.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/doroteo-edicion-25-aniversario/",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "v3-26",
+  "price": 255.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/termanthia/",
+  "vintage": "2014",
+  "note": ""
+ },
+ {
+  "id": "v3-27",
+  "price": 108.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/mauro-terreus/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v3-29",
+  "price": 395,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/vina-sastre-pesus/",
+  "vintage": "2019",
+  "note": ""
+ },
+ {
+  "id": "v3-39",
+  "price": 69.25,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/pago-de-los-capellanes-el-nogal/",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "v3-40",
+  "price": 46.9,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/ausas-interpretacion/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "v3-41",
+  "price": 40.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/carmelo-rodero-reserva/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v3-47",
+  "price": 23.2,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/oscar-tobia-reserva-blanco/",
+  "vintage": "2019",
+  "note": ""
+ },
+ {
+  "id": "v3-49",
+  "price": 69.1,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/que-bonito-cacareaba/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v3-56",
+  "price": 27.45,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/felix-azpilicueta-coleccion-privada-blanco/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "v3-59",
+  "price": 15.15,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/nivarius-blanco/",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "v3-62",
+  "price": 294.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/vina-tondonia-blanco-gran-reserva/",
+  "vintage": "2005",
+  "note": ""
+ },
+ {
+  "id": "v3-69",
+  "price": 13.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/perelada-5-fincas-reserva/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v3-70",
+  "price": 16.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/gaba-do-xil-o-barreiro/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v4-05",
+  "price": 15.25,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/gomez-cruzado-el-predilecto/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v4-10",
+  "price": 38.55,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/a-coroa-200-cestos/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v4-17",
+  "price": 38.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/o-luar-do-sil-vides-de-corgomo/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v4-23",
+  "price": 15.75,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/o-luar-do-sil/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v4-32",
+  "price": 28.7,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/dominio-del-bendito-las-sabias/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "v4-40",
+  "price": 36.3,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/at-roca-finca-els-gorgs/",
+  "vintage": "2014",
+  "note": ""
+ },
+ {
+  "id": "v4-41",
+  "price": 80.69,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/bufadors-vinya-del-rascara-brut-nature/",
+  "vintage": "2020",
+  "note": "otras añadas 2019: 93.65 €"
+ },
+ {
+  "id": "v4-44",
+  "price": 21.8,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/at-roca-vinya-esparter/",
+  "vintage": "2018",
+  "note": ""
+ },
+ {
+  "id": "v4-47",
+  "price": 27.15,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/gramona-brut-rosat/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
   "id": "v4-56",
   "price": 12.75,
   "shop": "Vinissimus",
@@ -80,11 +712,459 @@
   "note": ""
  },
  {
+  "id": "v4-65",
+  "price": 12.4,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/gonzalez-byass-nectar-pedro-ximenez/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v4-67",
+  "price": 28.6,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/cayetano-del-pino-palo-cortado-solera/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v4-71",
+  "price": 18,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/lustau-palo-cortado-peninsula/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v4-75",
+  "price": 23.45,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/monopole-clasico/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v5-26",
+  "price": 8.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/enate-rosado/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v5-27",
+  "price": 9.75,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/enate-crianza/",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "v5-38",
+  "price": 8.2,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/gonzalez-byass-croft-twist/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v5-40",
+  "price": 25.6,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/mar-de-frades-brut-nature/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v5-41",
+  "price": 5.2,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/cava-bach-estrisimo-brut/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v5-53",
+  "price": 90.25,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/abadia-retuerta-pago-de-valdebellon/",
+  "vintage": "2020",
+  "note": ""
+ },
+ {
+  "id": "v6-09",
+  "price": 21.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/queiron-mi-lugar/",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "v6-16",
+  "price": 8.2,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/ramon-bilbao-verdejo/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v6-17",
+  "price": 9.4,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/portia-verdejo/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v6-19",
+  "price": 7.1,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/rippa-dorii-verdejo/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v6-26",
+  "price": 39.25,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/albamar-albino/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v6-42",
+  "price": 14.4,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/can-sumoi-xarel-lo/",
+  "vintage": "2025",
+  "note": "oferta puntual 10.71 €"
+ },
+ {
   "id": "v6-45",
   "price": 16.5,
   "shop": "Vinissimus",
   "url": "https://www.vinissimus.com/es/vino/can-sumoi-perfum/",
   "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v6-55",
+  "price": 19.55,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/gran-colegiata-original/",
+  "vintage": "2021",
+  "note": ""
+ },
+ {
+  "id": "v6-57",
+  "price": 23.8,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/almirez/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v6-63",
+  "price": 21.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/angeles-de-amaren/",
+  "vintage": "2020",
+  "note": ""
+ },
+ {
+  "id": "v7-06",
+  "price": 17.65,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/vina-somoza-via-xviii/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v7-07",
+  "price": 25.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/fedellos-do-couto-conasbrancas/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "v7-11",
+  "price": 23.7,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/fedellos-do-couto-lomba-dos-ares/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v7-15",
+  "price": 10.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/guimaro/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v7-16",
+  "price": 25.6,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/dominio-do-bibei-lalume/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v7-18",
+  "price": 41.1,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/mein-o-gran-mein-castes-brancas/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v7-26",
+  "price": 34.9,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/pere-ventura-vintage/",
+  "vintage": "2017",
+  "note": ""
+ },
+ {
+  "id": "v7-43",
+  "price": 7.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/care-garnacha-blanca-nativa/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v7-54",
+  "price": 27.55,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/edetaria-seleccio-blanc/",
+  "vintage": "2024",
+  "note": "otras añadas 2017: 53.95 €"
+ },
+ {
+  "id": "v7-57",
+  "price": 27.55,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/edetaria-seleccio/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v7-61",
+  "price": 14.9,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/via-edetana-blanc/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "v7-62",
+  "price": 12.25,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/bernavi-xalera-blanc/",
+  "vintage": "2023",
+  "note": "oferta puntual 7.59 €"
+ },
+ {
+  "id": "v8-03",
+  "price": 25.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/merum-priorati-inici/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v8-06",
+  "price": 31.05,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/lo-mon/",
+  "vintage": "2018",
+  "note": ""
+ },
+ {
+  "id": "v8-07",
+  "price": 26.75,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/portu/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v8-14",
+  "price": 5.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/barahonda-carro/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v8-20",
+  "price": 11.25,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/tarima-hill/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "v8-24",
+  "price": 42.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/thalarn/",
+  "vintage": "2019",
+  "note": ""
+ },
+ {
+  "id": "v8-25",
+  "price": 32,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/taleia/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v8-26",
+  "price": 39.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/acusp/",
+  "vintage": "2022",
+  "note": ""
+ },
+ {
+  "id": "v8-29",
+  "price": 14.9,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/sios-cau-del-gat/",
+  "vintage": "2024",
+  "note": ""
+ },
+ {
+  "id": "v8-36",
+  "price": 15.4,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/josep-foraster-trepat/",
+  "vintage": "2025",
+  "note": "oferta puntual 10.82 €"
+ },
+ {
+  "id": "v9-15",
+  "price": 25.25,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/at-roca-pedregar/",
+  "vintage": "2018",
+  "note": ""
+ },
+ {
+  "id": "v9-16",
+  "price": 21.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/recaredo-l-infinit-brut-nature/",
+  "vintage": "2023",
+  "note": "oferta puntual 16.33 €"
+ },
+ {
+  "id": "v9-32",
+  "price": 263.6,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/grand-siecle-iteration-24-par-laurent-perrier/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v9-33",
+  "price": 83.95,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/billecart-salmon-brut-blanc-de-blancs/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v9-34",
+  "price": 93.7,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/billecart-salmon-brut-rose/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v9-35",
+  "price": 284.45,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/bollinger-la-grande-annee/",
+  "vintage": "2015",
+  "note": ""
+ },
+ {
+  "id": "v9-39",
+  "price": 115.8,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/bollinger-brut-rose/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v9-43",
+  "price": 62.8,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/veuve-clicquot-brut-rose/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v9-45",
+  "price": 65.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/pol-roger-brut-reserve/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v9-47",
+  "price": 79.65,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/charles-heidsieck-brut-reserve/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "v9-49",
+  "price": 73.65,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/gosset-grande-reserve/",
+  "vintage": null,
+  "note": ""
+ },
+ {
+  "id": "vetus-flor-de-vetus-verdejo-v",
+  "price": 8.2,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/flor-de-vetus-verdejo/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "vicente-gandia-ceramic-monastrell-v",
+  "price": 16.4,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/ceramic-monastrell/",
+  "vintage": "2023",
+  "note": ""
+ },
+ {
+  "id": "vinyes-domenech-bancal-del-bosc-tinto-v",
+  "price": 15.5,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/bancal-del-bosc/",
+  "vintage": "2025",
+  "note": ""
+ },
+ {
+  "id": "vinyes-domenech-furvus-v",
+  "price": 27.75,
+  "shop": "Vinissimus",
+  "url": "https://www.vinissimus.com/es/vino/furvus/",
+  "vintage": "2024",
   "note": ""
  }
 ]
