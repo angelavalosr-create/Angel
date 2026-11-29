@@ -2070,5 +2070,61 @@
   "url": "https://www.elcorteingles.es/supermercado/B001018768600522-joaquin-rebolledo-vino-blanco-godello-do-valdeorras-botella-75-cl/",
   "vintage": null,
   "note": ""
+ },
+ {
+  "id": "v4-33",
+  "price": 35.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/bodegas/bodegas-ordonez",
+  "vintage": "2023",
+  "note": "Drinks&Co 33,90 € (2019)"
+ },
+ {
+  "id": "v4-29",
+  "price": 71.1,
+  "shop": "Decántalo",
+  "url": "https://www.decantalo.com/es/es/la-mula-de-la-quietud.html",
+  "vintage": "2020",
+  "note": "Drinks&Co 61,17 € (2017)"
+ },
+ {
+  "id": "v4-37",
+  "price": 19.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/quinta-quietud-reserva-2018",
+  "vintage": "2018",
+  "note": "no disponible ahora; Decántalo 20,10 € (2020)"
+ },
+ {
+  "id": "v4-38",
+  "price": 39.9,
+  "shop": "Drinks&Co",
+  "url": "https://www.drinksco.es/vino-toro/latarce-seleccion-2019",
+  "vintage": "2019",
+  "note": "Bodeboca 39,90 € (2020-2021)"
+ },
+ {
+  "id": "v4-39",
+  "price": 23.85,
+  "shop": "El Corte Inglés",
+  "url": "https://www.elcorteingles.es/club-del-gourmet/A9933435-vino-tinto-moises-gran-vino-2015-toro/",
+  "vintage": "2015",
+  "note": "Lavinia 26,90 € (2012-2014)"
+ },
+ {
+  "id": "v4-42",
+  "price": 36.9,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/vina-el-corregidor-carrascal-2021",
+  "vintage": "2021",
+  "note": "agotado; 2020 a 34,95 €"
+ },
+ {
+  "id": "v4-45",
+  "price": 22.5,
+  "shop": "Bodeboca",
+  "url": "https://www.bodeboca.com/vino/albamar-ancestral-albarino?language_content_entity=es",
+  "vintage": "2024",
+  "note": "Lavinia 24,41 € (2024)"
  }
 ]
